@@ -27,7 +27,6 @@
 
 - **SIGAV**: Sistema Integrado de Gestão Ágil e Visibilidade da EJECT. É um PWA com API em Django REST e PostgreSQL que cuida de sprints/Scrum, kanban de projetos, painel de OKRs e KPIs, perfis e mandatos dos membros e integração com o GitHub.
 - **Estrela Potiguar**: plataforma de turismo para o Rio Grande do Norte, feita no Hackathon do Sol, onde passou para a segunda fase. Fiz o back-end em Django REST, com deploy no Render.
-- **Filtro de Fotos**: app desktop em Python (CustomTkinter) que separa fotos por reconhecimento facial e OCR.
 
 <h3 align="left">🛠 Linguagens e ferramentas</h3>
 
